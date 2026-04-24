@@ -1,9 +1,459 @@
-<html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Housen Li — scientific research profile in mathematical statistics, statistical inverse problems, imaging, graph-based statistics, and change-point analysis." />
+  <meta name="author" content="Housen Li" />
+  <meta property="og:title" content="Housen Li — Mathematical Statistics" />
+  <meta property="og:description" content="Research profile, selected publications, software, teaching, and contact information." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://housenli.github.io/" />
+  <title>Housen Li — Mathematical Statistics</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --panel: #ffffff;
+      --ink: #172033;
+      --muted: #657189;
+      --line: #dbe2ee;
+      --accent: #2056d4;
+      --accent-soft: #e8efff;
+      --accent-2: #0f8a9d;
+      --shadow: 0 20px 60px rgba(23, 32, 51, 0.10);
+      --radius: 22px;
+      --max: 1120px;
+    }
 
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 8% 0%, rgba(32, 86, 212, 0.12), transparent 34%),
+        radial-gradient(circle at 88% 8%, rgba(15, 138, 157, 0.12), transparent 30%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(18px);
+      background: rgba(246, 248, 251, 0.82);
+      border-bottom: 1px solid rgba(219, 226, 238, 0.75);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      min-height: 72px;
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-size: 1.08rem;
+      color: var(--ink);
+    }
+
+    .navlinks {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px 18px;
+      font-size: 0.95rem;
+    }
+
+    .navlinks a { color: var(--muted); font-weight: 650; }
+    .navlinks a:hover { color: var(--accent); text-decoration: none; }
+
+    main { padding-bottom: 80px; }
+
+    .hero {
+      padding: 86px 0 46px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.48fr) minmax(280px, 0.72fr);
+      gap: 34px;
+      align-items: stretch;
+    }
+
+    .hero-card, .side-card, .section-card {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(219, 226, 238, 0.92);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card { padding: clamp(28px, 4vw, 52px); }
+    .side-card { padding: 28px; }
+
+    .eyebrow {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 0.86rem;
+      letter-spacing: 0.02em;
+    }
+
+    h1, h2, h3 { line-height: 1.15; margin: 0; letter-spacing: -0.045em; }
+
+    h1 {
+      font-size: clamp(2.65rem, 7vw, 5.4rem);
+      margin-bottom: 18px;
+    }
+
+    .subtitle {
+      font-size: clamp(1.18rem, 2vw, 1.5rem);
+      color: var(--muted);
+      max-width: 760px;
+      margin: 0 0 28px;
+    }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      background: #fff;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .button:hover { transform: translateY(-1px); text-decoration: none; }
+
+    .profile-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
+    .profile-list li { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .profile-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .label { display: block; color: var(--muted); font-size: 0.83rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
+    .value { font-weight: 750; color: var(--ink); }
+
+    section { padding-top: 36px; }
+    .section-card { padding: clamp(24px, 3vw, 36px); }
+    .section-head { display: flex; justify-content: space-between; gap: 20px; align-items: end; margin-bottom: 22px; }
+    h2 { font-size: clamp(1.75rem, 3vw, 2.45rem); }
+    .section-note { color: var(--muted); margin: 8px 0 0; max-width: 720px; }
+
+    .grid { display: grid; gap: 18px; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+    .tile {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      background: linear-gradient(180deg, #fff, #fbfcff);
+    }
+
+    .tile h3 { font-size: 1.1rem; margin-bottom: 8px; letter-spacing: -0.02em; }
+    .tile p { margin: 0; color: var(--muted); }
+
+    .pubs { display: grid; gap: 14px; counter-reset: pub; }
+    .pub {
+      display: grid;
+      grid-template-columns: 42px minmax(0, 1fr);
+      gap: 12px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fff;
+    }
+
+    .pub::before {
+      counter-increment: pub;
+      content: counter(pub);
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 900;
+    }
+
+    .pub-title { font-weight: 850; color: var(--ink); }
+    .pub-meta { color: var(--muted); font-size: 0.95rem; margin-top: 4px; }
+    .tagrow { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+    .tag { padding: 6px 10px; border-radius: 999px; background: #f0f4fa; color: #4d5a70; font-size: 0.86rem; font-weight: 750; }
+
+    .timeline { display: grid; gap: 12px; }
+    .timeitem { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .timeitem:last-child { border-bottom: 0; }
+    .year { color: var(--accent); font-weight: 900; }
+
+    footer { padding: 34px 0 60px; color: var(--muted); }
+    footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+
+    @media (max-width: 880px) {
+      .hero, .grid.two, .grid.three { grid-template-columns: 1fr; }
+      nav { align-items: flex-start; flex-direction: column; padding: 16px 0; }
+      .navlinks { justify-content: flex-start; }
+      .hero { padding-top: 48px; }
+      .timeitem { grid-template-columns: 1fr; gap: 4px; }
+    }
+  </style>
+</head>
 <body>
-  <h1>Housen Li</h1>
-  <p>Welcome to my website!</p>
-  <p>Under Construction!</p>
-</body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Primary navigation">
+        <a class="brand" href="#top">Housen Li</a>
+        <div class="navlinks">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#software">Software</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
 
+  <main id="top" class="wrap">
+    <div class="hero">
+      <section class="hero-card" aria-labelledby="hero-title">
+        <span class="eyebrow">Mathematical Statistics · Research Profile</span>
+        <h1 id="hero-title">Housen Li</h1>
+        <p class="subtitle">
+          I work in mathematical statistics, with interests in statistical inverse problems,
+          imaging, change-point analysis, optimization, empirical processes, and statistics on graphs.
+        </p>
+        <div class="tagrow" aria-label="Research keywords">
+          <span class="tag">Mathematical Statistics</span>
+          <span class="tag">Statistical Inverse Problems</span>
+          <span class="tag">Imaging</span>
+          <span class="tag">Change-point Analysis</span>
+          <span class="tag">Graph-based Statistics</span>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="https://scholar.google.com/citations?hl=en&user=bfH3tUcAAAAJ">Google Scholar</a>
+          <a class="button" href="https://dblp.org/pid/35/8619.html">DBLP</a>
+          <a class="button" href="https://orcid.org/0000-0002-2434-9878">ORCID</a>
+          <a class="button" href="https://github.com/housenli">GitHub</a>
+        </div>
+      </section>
+
+      <aside class="side-card" aria-label="Profile summary">
+        <ul class="profile-list">
+          <li>
+            <span class="label">Affiliation</span>
+            <span class="value">Georg-August-Universität Göttingen</span>
+          </li>
+          <li>
+            <span class="label">Role</span>
+            <span class="value">Researcher / Postdoctoral Researcher</span>
+          </li>
+          <li>
+            <span class="label">Email</span>
+            <span class="value"><a href="mailto:housen.li@mathematik.uni-goettingen.de">housen.li@mathematik.uni-goettingen.de</a></span>
+          </li>
+          <li>
+            <span class="label">Profile</span>
+            <span class="value">Verified Google Scholar profile</span>
+          </li>
+          <li>
+            <span class="label">Location</span>
+            <span class="value">Göttingen, Germany</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+
+    <section id="research" class="section-card" aria-labelledby="research-title">
+      <div class="section-head">
+        <div>
+          <h2 id="research-title">Research</h2>
+          <p class="section-note">My work combines statistical theory, computational methods, and applications in modern data analysis.</p>
+        </div>
+      </div>
+      <div class="grid three">
+        <article class="tile">
+          <h3>Statistical inverse problems</h3>
+          <p>Regularization, adaptive tuning, multiscale estimators, and statistical guarantees for ill-posed models.</p>
+        </article>
+        <article class="tile">
+          <h3>Change-point analysis</h3>
+          <p>Multiscale segmentation, false-discovery-rate control, and computationally efficient online and large-scale detection.</p>
+        </article>
+        <article class="tile">
+          <h3>Imaging and graph statistics</h3>
+          <p>Variational methods, total variation regularization, graph cuts, and distributional limits for graph-based procedures.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section-card" aria-labelledby="pub-title">
+      <div class="section-head">
+        <div>
+          <h2 id="pub-title">Selected publications</h2>
+          <p class="section-note">A compact selection for the homepage. For a complete and current list, see Google Scholar or DBLP.</p>
+        </div>
+      </div>
+      <div class="pubs">
+        <article class="pub">
+          <div>
+            <a class="pub-title" href="https://doi.org/10.1214/16-EJS1131">FDR-control in multiscale change-point segmentation</a>
+            <div class="pub-meta">Housen Li, Axel Munk, Hannes Sieling. Electronic Journal of Statistics, 2016.</div>
+          </div>
+        </article>
+        <article class="pub">
+          <div>
+            <a class="pub-title" href="https://doi.org/10.1137/17M1129022">The Averaged Kaczmarz Iteration for Solving Inverse Problems</a>
+            <div class="pub-meta">Housen Li, Markus Haltmeier. SIAM Journal on Imaging Sciences, 2018.</div>
+          </div>
+        </article>
+        <article class="pub">
+          <div>
+            <a class="pub-title" href="https://doi.org/10.3390/a13110296">Variational Multiscale Nonparametric Regression: Algorithms and Implementation</a>
+            <div class="pub-meta">Miguel del Álamo, Housen Li, Axel Munk, Frank Werner. Algorithms, 2020.</div>
+          </div>
+        </article>
+        <article class="pub">
+          <div>
+            <a class="pub-title" href="https://doi.org/10.1214/20-AOS2001">Frame-constrained total variation regularization for white noise regression</a>
+            <div class="pub-meta">Miguel del Álamo, Housen Li, Axel Munk. Annals of Statistics, 2021.</div>
+          </div>
+        </article>
+        <article class="pub">
+          <div>
+            <a class="pub-title" href="https://doi.org/10.1038/s43588-021-00039-8">Multiple haplotype reconstruction from allele frequency data</a>
+            <div class="pub-meta">Marta Pelizzola, Merle Behr, Housen Li, Axel Munk, Andreas Futschik. Nature Computational Science, 2021.</div>
+          </div>
+        </article>
+        <article class="pub">
+          <div>
+            <a class="pub-title" href="https://doi.org/10.1146/annurev-statistics-040120-030531">A Variational View on Statistical Multiscale Estimation</a>
+            <div class="pub-meta">Markus Haltmeier, Housen Li, Axel Munk. Annual Review of Statistics and Its Application, 2022.</div>
+          </div>
+        </article>
+        <article class="pub">
+          <div>
+            <a class="pub-title" href="https://jmlr.org/papers/v25/23-0473.html">Optimistic Search: Change Point Estimation for Large-scale Data via Adaptive Logarithmic Queries</a>
+            <div class="pub-meta">Solt Kovács, Housen Li, Lorenz Haubner, Axel Munk, Peter Bühlmann. Journal of Machine Learning Research, 2024.</div>
+          </div>
+        </article>
+        <article class="pub">
+          <div>
+            <a class="pub-title" href="https://doi.org/10.1214/25-EJS2476">Distributional limits of graph cuts on discretized grids</a>
+            <div class="pub-meta">Leo Suchan, Housen Li, Axel Munk. Electronic Journal of Statistics, 2025.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="software" class="section-card" aria-labelledby="software-title">
+      <div class="section-head">
+        <div>
+          <h2 id="software-title">Software</h2>
+          <p class="section-note">Selected research software and implementations.</p>
+        </div>
+      </div>
+      <div class="grid two">
+        <article class="tile">
+          <h3><a href="https://github.com/housenli/pyMIND">pyMIND</a></h3>
+          <p>Python implementation of Multiscale Nemirovski–Dantzig estimators.</p>
+        </article>
+        <article class="tile">
+          <h3>Research code</h3>
+          <p>Additional implementations and reproducibility material can be linked here as they become public.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="teaching" class="section-card" aria-labelledby="teaching-title">
+      <div class="section-head">
+        <div>
+          <h2 id="teaching-title">Teaching and seminars</h2>
+          <p class="section-note">Selected teaching activities and seminars in mathematical statistics.</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeitem">
+          <div class="year">2024</div>
+          <div>
+            <strong>Seminar on Empirical Processes</strong><br />
+            Seminar in mathematical statistics, Georg-August-Universität Göttingen.
+          </div>
+        </div>
+        <div class="timeitem">
+          <div class="year">2018–present</div>
+          <div>
+            <strong>Researcher, Georg-August-Universität Göttingen</strong><br />
+            Research in mathematical statistics, inverse problems, optimization, and change-point analysis.
+          </div>
+        </div>
+        <div class="timeitem">
+          <div class="year">2011–2016</div>
+          <div>
+            <strong>Doctoral studies, Georg-August-Universität Göttingen</strong><br />
+            Advisors: Markus Haltmeier and Axel Munk.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-card" aria-labelledby="contact-title">
+      <div class="section-head">
+        <div>
+          <h2 id="contact-title">Contact</h2>
+          <p class="section-note">For research questions, collaboration, or seminar enquiries, please get in touch by email.</p>
+        </div>
+      </div>
+      <div class="grid two">
+        <article class="tile">
+          <h3>Email</h3>
+          <p><a href="mailto:housen.li@mathematik.uni-goettingen.de">housen.li@mathematik.uni-goettingen.de</a></p>
+        </article>
+        <article class="tile">
+          <h3>Profiles</h3>
+          <p>
+            <a href="https://scholar.google.com/citations?hl=en&user=bfH3tUcAAAAJ">Google Scholar</a> ·
+            <a href="https://dblp.org/pid/35/8619.html">DBLP</a> ·
+            <a href="https://orcid.org/0000-0002-2434-9878">ORCID</a> ·
+            <a href="https://github.com/housenli">GitHub</a>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Housen Li</span>
+      <span>Built for GitHub Pages · housenli.github.io</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
 </html>
