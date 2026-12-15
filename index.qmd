@@ -1,0 +1,28 @@
+---
+title: Housen Li
+subtitle: Mathematical Statistics · Statistical Learning · Computational Statistics
+listing:
+  - id: recent-publications
+    contents: publications/records.yml
+    type: default
+    sort: "year desc"
+    max-items: 3
+    filter-ui: false
+    sort-ui: false
+    fields: [title, author, year, venue]
+---
+
+[Institute for Mathematical Stochastics · University of Göttingen]{.profile-affiliation}
+
+I am a mathematical statistician pursuing application-oriented research. My work combines the development of statistical methods for complex, high-dimensional data, the characterisation of their fundamental statistical limits, and the design of computationally efficient algorithms. I am particularly interested in inference problems where the objects of interest are high-dimensional, indirectly observed, or not fully identifiable from the available data. A unifying principle of my research is to identify and exploit low-complexity structures that capture the essential information. This perspective connects my work on change-point analysis, nonparametric statistics, statistical inverse problems, and graph-based learning.
+
+Applications shape the mathematical questions. I have combined methodological research with statistical consulting, interdisciplinary project development, and data science teaching. Through collaborations in electrophysiology, microscopy, magnetic resonance imaging, materials physics, and biomedicine, I investigate how noise, incomplete or indirect observations, statistical dependence, and computational constraints affect what can reliably be inferred from modern datasets. The goal is to address these challenges by developing mathematically rigorous and computationally scalable methods that deliver scientifically interpretable results.
+
+[Email](mailto:housen.li@mathematik.uni-goettingen.de) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=bfH3tUcAAAAJ) · [ORCID](https://orcid.org/0000-0002-2434-9878) · [GitHub](https://github.com/housenli)
+
+## Recent publications
+
+::: {#recent-publications}
+:::
+
+[All publications](publications/index.qmd)

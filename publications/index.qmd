@@ -1,0 +1,99 @@
+---
+title: Publications
+page-layout: full
+listing:
+  - id: change-point-papers
+    contents: records.yml
+    include:
+      categories: Change-point analysis
+    type: table
+    sort: "year desc"
+    sort-ui: [year, title, author]
+    filter-ui: [year, title, author, venue]
+    page-size: 50
+    fields: [year, title, author, venue]
+    field-display-names:
+      year: Year
+      author: Authors
+      venue: Venue
+  - id: nonparametric-papers
+    contents: records.yml
+    include:
+      categories: Nonparametric inference and inverse problems
+    type: table
+    sort: "year desc"
+    sort-ui: [year, title, author]
+    filter-ui: [year, title, author, venue]
+    page-size: 50
+    fields: [year, title, author, venue]
+    field-display-names:
+      year: Year
+      author: Authors
+      venue: Venue
+  - id: graph-papers
+    contents: records.yml
+    include:
+      categories: Statistical learning on graphs
+    type: table
+    sort: "year desc"
+    sort-ui: [year, title, author]
+    filter-ui: [year, title, author, venue]
+    page-size: 50
+    fields: [year, title, author, venue]
+    field-display-names:
+      year: Year
+      author: Authors
+      venue: Venue
+  - id: applications-papers
+    contents: records.yml
+    include:
+      categories: Applications in natural sciences and medicine
+    type: table
+    sort: "year desc"
+    sort-ui: [year, title, author]
+    filter-ui: [year, title, author, venue]
+    page-size: 50
+    fields: [year, title, author, venue]
+    field-display-names:
+      year: Year
+      author: Authors
+      venue: Venue
+---
+
+See my [Google Scholar profile](https://scholar.google.com/citations?user=bfH3tUcAAAAJ&hl=en&oi=ao) for the complete list.
+
+## Change-point analysis
+
+::: {#change-point-papers}
+:::
+
+## Nonparametric inference and inverse problems
+
+::: {#nonparametric-papers}
+:::
+
+## Statistical learning on graphs
+
+::: {#graph-papers}
+:::
+
+## Applications in natural sciences and medicine
+
+::: {#applications-papers}
+:::
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".quarto-listing-table .listing-author").forEach((authorList) => {
+    const parts = authorList.textContent.split(/(,\s*)/);
+    authorList.replaceChildren(...parts.map((part) => {
+      if (part.trim() !== "Housen Li") return part;
+      const name = document.createElement("strong");
+      name.textContent = part;
+      return name;
+    }));
+  });
+});
+</script>
+```

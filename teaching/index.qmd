@@ -1,0 +1,20 @@
+---
+title: Teaching
+---
+
+I teach in the Faculty of Mathematics and Computer Science at the University of Göttingen and in the Cluster of Excellence Multiscale Bioimaging (MBExC). The MBExC lectures are for selected graduate students and early-career researchers in the natural and life sciences.
+
+| Semester | Course |
+| --- | --- |
+| Winter 2026/27 | **Statistical and Computational Data Science I** (MBExC). An introduction to statistical methods and data analysis at Hertha Sponer College. [Course announcement](https://mbexc.de/events/hertha-sponer-college-advanced-methods-course-22/) |
+| Winter 2025/26 | **Statistical and Computational Data Science I** (MBExC) |
+| Winter 2024/25 | **Diskrete Stochastik für Studierende der Informatik** |
+| Summer 2024 | **Seminar on Empirical Processes**. Undergraduate and graduate seminar with Axel Munk and Shayan Hundrieser. [Seminar announcement](https://stochastik.math.uni-goettingen.de/fileadmin/user_upload/documents/announcement_EmpProcesses_2024SS.pdf) |
+| Winter 2023/24 | **Statistical and Computational Data Science II** (MBExC) |
+| Summer 2023 | **Statistical and Computational Data Science I** (MBExC) |
+| Winter 2022/23 | **Statistical Theory for Deep Learning** |
+| Summer 2022 | **Statistical and Computational Data Science I** (MBExC) |
+| Winter 2021/22 | **Statistical and Computational Data Science III** (MBExC) |
+| Summer 2021 | **Statistical and Computational Data Science II** (MBExC) |
+| Winter 2020/21 | **Elementary Lecture on Basic Statistical Methods** (MBExC) |
+| Summer 2020 | **Advanced Data Analysis: From a Natural Science Perspective** (MBExC) |

@@ -1,0 +1,252 @@
+- year: 2026
+  title: Tail-robust change point detection and estimation in high-dimensional regression
+  author: Haeran Cho, Housen Li
+  venue: arXiv preprint
+  path: https://arxiv.org/abs/2612.22385
+  categories: [Change-point analysis]
+- year: 2026
+  title: Covariance scanning for adaptively optimal change point detection in high-dimensional linear models
+  author: Haeran Cho, Housen Li
+  venue: Bernoulli (forthcoming)
+  path: https://arxiv.org/abs/2507.02552
+  categories: [Change-point analysis]
+- year: 2026
+  title: 'Online jump and kink detection in segmented linear regression: Statistical optimality meets computational efficiency'
+  author: Annika Hüselitz, Housen Li, Axel Munk
+  venue: Journal of Time Series Analysis
+  path: https://doi.org/10.1111/jtsa.70035
+  categories: [Change-point analysis]
+- year: 2026
+  title: 'Quick adaptive ternary segmentation: An efficient decoding procedure for hidden Markov models'
+  author: Alexandre Mösching, Housen Li, Axel Munk
+  venue: Journal of Computational and Graphical Statistics
+  path: https://doi.org/10.1080/10618600.2025.2572328
+  categories: [Change-point analysis]
+- year: 2026
+  title: Inferring cooperativity from pooled measurements
+  author: Robin Requadt, Housen Li
+  venue: arXiv preprint
+  path: https://arxiv.org/abs/2607.03088
+  categories: [Nonparametric inference and inverse problems]
+- year: 2026
+  title: Adaptive monotonicity testing in sublinear time
+  author: Housen Li, Zhi Liu, Axel Munk
+  venue: IEEE Transactions on Information Theory
+  path: https://doi.org/10.1109/TIT.2025.3646887
+  categories: [Nonparametric inference and inverse problems]
+- year: 2025
+  title: Detection and inference of changes in high-dimensional linear regression with non-sparse structures
+  author: Haeran Cho, Tobias Kley, Housen Li
+  venue: Journal of the Royal Statistical Society Series B 87 (5), 1528-1552
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AhMod-77fHWUC
+  categories: [Change-point analysis]
+- year: 2025
+  title: Central limit theorems for the eigenvalues of graph Laplacians on data clouds
+  author: Chenghui Li, Nicolás García Trillos, Housen Li, Leo Suchan
+  venue: arXiv preprint
+  path: https://arxiv.org/abs/2507.18803
+  categories: [Statistical learning on graphs]
+- year: 2025
+  title: Robust inference of cooperative behaviour of multiple ion channels in voltage-clamp recordings
+  author: Robin Requadt, Manuel Fink, Patrick Kubica, Claudia Steinem, Axel Munk, Housen Li
+  venue: IEEE Transactions on NanoBioscience 24 (3), 305-317
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3ABqipwSGYUEgC
+  categories: [Nonparametric inference and inverse problems, Applications in natural sciences and medicine]
+- year: 2025
+  title: Weak convergence of Bayes estimators under general loss functions
+  author: Robin Requadt, Housen Li, Axel Munk
+  venue: Bayesian Analysis, 1-28
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3A70eg2SAEIzsC
+  categories: [Nonparametric inference and inverse problems]
+- year: 2025
+  title: Distributional limits of graph cuts on discretized grids
+  author: Leo Suchan, Housen Li, Axel Munk
+  venue: Electronic Journal of Statistics
+  path: https://doi.org/10.1214/25-EJS2476
+  categories: [Statistical learning on graphs]
+- year: 2024
+  title: 'Optimistic Search: Change Point Estimation for Large-scale Data via Adaptive Logarithmic Queries'
+  author: Solt Kovács, Housen Li, Lorenz Haubner, Axel Munk, Peter Bühlmann
+  venue: Journal of Machine Learning Research
+  path: https://jmlr.org/papers/v25/23-0871.html
+  categories: [Change-point analysis]
+- year: 2024
+  title: 'MultiMatch: geometry-informed colocalization in multi-color super-resolution microscopy'
+  author: Julia Naas, Giacomo Nies, Housen Li, Stefan Stoldt, Bernhard Schmitzer, Stefan Jakobs, Axel Munk
+  venue: Communications Biology 7 (1), 1139
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3ANMxIlDl6LWMC
+  categories: [Applications in natural sciences and medicine]
+- year: 2024
+  title: Multiscale Quantile Regression with Local Error Control
+  author: Zhi Liu, Housen Li
+  venue: arXiv preprint
+  path: https://arxiv.org/abs/2403.11356
+  categories: [Change-point analysis]
+- year: 2024
+  title: Adaptive minimax optimality in statistical inverse problems via SOLIT--Sharp Optimal Lepskii-Inspired Tuning
+  author: Housen Li, Frank Werner
+  venue: Inverse Problems 40 (2)
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AM3NEmzRMIkIC
+  categories: [Nonparametric inference and inverse problems]
+- year: 2023
+  title: 'Seeded binary segmentation: a general methodology for fast and optimal change point detection'
+  author: Solt Kovács, Peter Bühlmann, Housen Li, Axel Munk
+  venue: Biometrika 110 (1), 249--256
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3A-f6ydRqryjwC
+  categories: [Change-point analysis]
+- year: 2023
+  title: A scalable clustering algorithm to approximate graph cuts
+  author: Leo Suchan, Housen Li, Axel Munk
+  venue: arXiv preprint
+  path: https://arxiv.org/abs/2308.09613
+  categories: [Statistical learning on graphs]
+- year: 2022
+  title: Increased cytosolic calcium buffering contributes to a cellular arrhythmogenic substrate in iPSC-cardiomyocytes from patients with dilated cardiomyopathy
+  author: Philipp Jung, Fitzwilliam Seibertz, Funsho Emmanuel Fakuade, Nadezda Ignatyeva, Shrivatsan Sampathkumar, Melanie Ritter, Housen Li, Fleur Elizabeth Mason, Antje Ebert, Niels Voigt
+  venue: Basic Research in Cardiology
+  path: https://doi.org/10.1007/s00395-022-00912-z
+  categories: [Applications in natural sciences and medicine]
+- year: 2022
+  title: A Variational View on Statistical Multiscale Estimation
+  author: Markus Haltmeier, Housen Li, Axel Munk
+  venue: Annual Review of Statistics and Its Application
+  path: https://doi.org/10.1146/annurev-statistics-040120-030531
+  categories: [Nonparametric inference and inverse problems]
+- year: 2021
+  title: Multiple haplotype reconstruction from allele frequency data
+  author: Marta Pelizzola, Merle Behr, Housen Li, Axel Munk, Andreas Futschik
+  venue: Nature Computational Science
+  path: https://doi.org/10.1038/s43588-021-00056-5
+  categories: [Applications in natural sciences and medicine]
+- year: 2021
+  title: Frame-constrained total variation regularization for white noise regression
+  author: Miguel del Álamo, Housen Li, Axel Munk
+  venue: The Annals of Statistics
+  path: https://doi.org/10.1214/20-AOS2001
+  categories: [Nonparametric inference and inverse problems]
+- year: 2020
+  title: 'NETT: Solving Inverse Problems with Deep Neural Networks'
+  author: Housen Li, Johannes Schwab, Stephan Antholzer, Markus Haltmeier
+  venue: Inverse Problems
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3A7PzlFSSx8tAC
+  categories: [Nonparametric inference and inverse problems]
+- year: 2020
+  title: The essential histogram
+  author: Housen Li, Axel Munk, Hannes Sieling, Guenther Walther
+  venue: Biometrika 107 (2), 347--364
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3A4TOpqqG69KYC
+  categories: [Change-point analysis, Nonparametric inference and inverse problems]
+- year: 2020
+  title: Empirical Risk Minimization as Parameter Choice Rule for General Linear Regularization Methods
+  author: Housen Li, Frank Werner
+  venue: Ann. Inst. H. Poincaré Probab. Statist. 56 (1), 405--427
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AM3ejUd6NZC8C
+  categories: [Nonparametric inference and inverse problems]
+- year: 2020
+  title: 'Seeded intervals and noise level estimation in change point detection: A discussion of Fryzlewicz (2020)'
+  author: Solt Kovács, Housen Li, Peter Bühlmann
+  venue: Journal of the Korean Statistical Society 49, 1081--1089
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AHDshCWvjkbEC
+  categories: [Change-point analysis]
+- year: 2020
+  title: 'Photonic Imaging with Statistical Guarantees: From Multiscale Testing to Multiscale Estimation'
+  author: Axel Munk, Katharina Proksch, Housen Li, Frank Werner
+  venue: Nanoscale Photonic Imaging, 283-312
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AhFOr9nPyWt4C
+  categories: [Applications in natural sciences and medicine]
+- year: 2020
+  title: 'Variational Multiscale Nonparametric Regression: Algorithms and Implementation'
+  author: Miguel del Álamo, Housen Li, Axel Munk, Frank Werner
+  venue: Algorithms
+  path: https://doi.org/10.3390/a13110296
+  categories: []
+- year: 2019
+  title: 'Multiscale Change-point Segmentation: Beyond Step Functions'
+  author: Housen Li, Qinghai Guo, Axel Munk
+  venue: Electronic Journal of Statistics 13 (2), 3254-3296
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AWp0gIr-vW9MC
+  categories: [Change-point analysis]
+- year: 2018
+  title: The Averaged Kaczmarz Iteration for Solving Inverse Problems
+  author: Housen Li, Markus Haltmeier
+  venue: SIAM Journal on Imaging Sciences
+  path: https://doi.org/10.1137/17M1146178
+  categories: [Nonparametric inference and inverse problems]
+- year: 2018
+  title: 'Variational Multiscale Nonparametric Regression: Smooth Functions'
+  author: Markus Grasmair, Housen Li, Axel Munk
+  venue: Ann. Inst. H. Poincaré Probab. Statist. 54 (2), 1058-1097
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AroLk4NBRz8UC
+  categories: [Nonparametric inference and inverse problems]
+- year: 2018
+  title: A linear time algorithm for multiscale quantile simulation
+  author: C Huang, Housen Li, L Cheng, W Peng
+  venue: arXiv preprint
+  path: https://arxiv.org/abs/1804.10889
+  categories: []
+- year: 2016
+  title: FDR-control in multiscale change-point segmentation
+  author: Housen Li, Axel Munk, Hannes Sieling
+  venue: Electronic Journal of Statistics
+  path: https://doi.org/10.1214/16-EJS1131
+  categories: [Change-point analysis]
+- year: 2016
+  title: Variational estimators in statistical multiscale analysis
+  author: Housen Li
+  venue: Doctoral dissertation, University of Göttingen
+  path: https://doi.org/10.53846/goediss-5657
+  categories: [Nonparametric inference and inverse problems]
+- year: 2015
+  title: Justifying Tensor-Driven Diffusion from Structure-Adaptive Statistics of Natural Images
+  author: Pascal Peter, Joachim Weickert, Axel Munk, Tatyana Krivobokova, Housen Li
+  venue: Energy Minimization Methods in Computer Vision and Pattern Recognition, 263-277
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3ALkGwnXOMwfcC
+  categories: [Applications in natural sciences and medicine]
+- year: 2014
+  title: Aggregated motion estimation for real‐time MRI reconstruction
+  author: Housen Li, Markus Haltmeier, Shuo Zhang, Jens Frahm, Axel Munk
+  venue: Magnetic resonance in medicine 72 (4), 1039-1048
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AYsMSGLbcyi4C
+  categories: [Applications in natural sciences and medicine]
+- year: 2013
+  title: Accurate, Validated and Fast Evaluation of Bézier Tensor Product Surfaces
+  author: H Jiang, Housen Li, L Cheng, R Barrio, C Hu, X Liao
+  venue: Reliable Computing 18, 55-72
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3A_Qo2XoVZTnwC
+  categories: []
+- year: 2013
+  title: Aggregated Motion Estimation for Parallel Real-Time MRI
+  author: Housen Li, Markus Haltmeier, Shuo Zhang, Jens Frahm, Axel Munk
+  venue: Proceedings 59th ISI World Statistics Congress, 1796 -- 1800
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AIjCSPb-OGe4C
+  categories: [Applications in natural sciences and medicine]
+- year: 2011
+  title: Incremental manifold learning by spectral embedding methods
+  author: Housen Li, Hao Jiang, Roberto Barrio, Xiangke Liao, Lizhi Cheng, Fang Su
+  venue: Pattern Recognition Letters
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3Ad1gkVwhDpl0C
+  categories: [Statistical learning on graphs]
+- year: 2011
+  title: Accurate evaluation of a polynomial in Chebyshev form
+  author: H Jiang, R Barrio, Housen Li, X Liao, L Cheng, F Su
+  venue: Applied Mathematics and Computation 217 (23), 9702-9716
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AQIV2ME_5wuYC
+  categories: []
+- year: 2011
+  title: A second-order and two-scale computation method for heat conduction equation with rapidly oscillatory coefficients
+  author: F Su, Z Xu, QL Dong, HS Li
+  venue: Finite Elements in Analysis and Design 47 (3), 276-280
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3Aj3f4tGmQtD8C
+  categories: []
+- year: 2011
+  title: Bounds analysis of singular values for real symmetric interval matrices
+  author: F Su, Z Xu, Q Dong, Housen Li
+  venue: Int. J. Res. Rev. Appl. Sci. 6 (4), 391
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3ARHpTSmoSYBkC
+  categories: []
+- year: 2009
+  title: Some second-derivative-free variants of Halley’s method for multiple roots
+  author: S Li, Housen Li, L Cheng
+  venue: Applied Mathematics and Computation 215 (6), 2192-2198
+  path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3A9ZlFYXVOiuMC
+  categories: []

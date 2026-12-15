@@ -1,0 +1,18 @@
+---
+title: Research
+---
+## Change-point analysis
+
+Multiscale segmentation, false discovery rate control, and computationally efficient detection of change points in large data sets.
+
+## Nonparametric inference and inverse problems
+
+Regularization, adaptive tuning, and multiscale estimation for nonparametric inference and for recovering signals and images from noisy, indirect measurements. I study both computational methods and their statistical guarantees.
+
+## Statistical learning on graphs
+
+I develop algorithms and study distributional limits for graph-based methods, with a focus on graph cuts and graph Laplacians.
+
+## Applications in natural sciences and medicine
+
+Interdisciplinary collaborations in electrophysiology, microscopy, magnetic resonance imaging, materials physics, and biomedicine. These collaborations motivate statistical methods for noisy, incomplete, or indirect measurements.

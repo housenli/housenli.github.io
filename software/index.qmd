@@ -1,0 +1,77 @@
+---
+title: Software
+---
+
+:::: {.software-grid}
+
+::: {.software-card}
+## [tacos](https://github.com/housenli/tacos)
+
+::: {.software-figure}
+[![](figures/tacos-simulation.png){fig-alt="Simulation results comparing change-point detection rates and localisation error across sparsity levels for Gaussian and Student’s t data." width=2066 height=864}](figures/tacos-simulation.png "View full-size tacos figure")
+:::
+
+R package that uses truncated covariance scanning to detect and locate a single change point in high-dimensional linear regression, with robustness to heavy-tailed data.
+:::
+
+::: {.software-card}
+## [inferchange](https://github.com/housenli/inferchange)
+
+::: {.software-figure}
+[![](figures/inferchange-confidence-intervals.png){fig-alt="Original and de-sparsified estimates with 90% simultaneous confidence intervals across variables. Two intervals above zero are highlighted." width=1832 height=814}](figures/inferchange-confidence-intervals.png "View full-size inferchange figure")
+:::
+
+R package for detecting multiple change points and drawing inference about changes in high-dimensional linear regression using multiscale covariance scanning.
+:::
+
+::: {.software-card}
+## [FDRSeg](https://github.com/cran/FDRSeg)
+
+::: {.software-figure}
+[![](figures/fdrseg-comparison.png){fig-alt="Three panels compare change-point estimates from SMUCE at two settings and FDRSeg on the same noisy step signal." width=1314 height=780}](figures/fdrseg-comparison.png "View full-size FDRSeg figure")
+:::
+
+R package for multiscale change-point segmentation with false discovery rate control.
+:::
+
+::: {.software-card}
+## [essHist](https://github.com/cran/essHist)
+
+::: {.software-figure}
+[![](figures/esshist-density.png){fig-alt="An empirical cumulative distribution on the left and a histogram on the right, with sharp peaks near 2 and 4." width=1238 height=520}](figures/esshist-density.png "View full-size essHist figure")
+:::
+
+R package that uses multiscale inference to construct histograms for density estimation and feature detection.
+:::
+
+::: {.software-card}
+## [haploSep](https://github.com/housenli/haploSep)
+
+::: {.software-figure}
+[![](figures/haplosep-frequencies.png){fig-alt="Frequency trajectories for three haplotypes from T0 to T60 in replicate 3, with mean frequency accuracy scores of 0.983, 0.990, and 0.994." width=914 height=908}](figures/haplosep-frequencies.png "View full-size haploSep figure")
+:::
+
+R package for estimating dominant haplotypes and their frequencies from allele frequency measurements across samples.
+:::
+
+::: {.software-card}
+## [pyMIND](https://github.com/housenli/pyMIND)
+
+::: {.software-figure}
+[![](figures/pymind-denoising.png){fig-alt="A noisy grayscale butterfly image on the left and its denoised result on the right." width=2174 height=1174}](figures/pymind-denoising.png "View full-size pyMIND figure")
+:::
+
+Python implementation of Multiscale Nemirovski–Dantzig estimators.
+:::
+
+::: {.software-card}
+## [MIND](https://github.com/housenli/MIND)
+
+::: {.software-figure}
+[![](figures/mind-comparison.png){fig-alt="Surface and contour plots comparing the true function with the ST and MIND estimates." width=2220 height=1336}](figures/mind-comparison.png "View full-size MIND figure")
+:::
+
+MATLAB implementation and reproduction code for [Variational Multiscale Nonparametric Regression](https://doi.org/10.3390/a13110296).
+:::
+
+::::

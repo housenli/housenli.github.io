@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+
+website:
+  title: Housen Li
+  description: Research in mathematical statistics at the University of Göttingen.
+  site-url: https://housenli.github.io/
+  navbar:
+    background: "#536878"
+    left:
+      - href: research/index.qmd
+        text: Research
+      - href: publications/index.qmd
+        text: Publications
+      - href: software/index.qmd
+        text: Software
+      - href: teaching/index.qmd
+        text: Teaching
+  page-footer:
+    left: Housen Li · University of Göttingen
+    right:
+      - icon: envelope
+        href: mailto:housen.li@mathematik.uni-goettingen.de
+        aria-label: Email Housen Li
+      - icon: github
+        href: https://github.com/housenli
+        aria-label: Housen Li on GitHub
+    background: "#536878"
+
+date-format: "D MMMM YYYY"
+
+format:
+  html:
+    theme: tango
+    css: styles.css
+    toc: false
+    html-math-method: katex

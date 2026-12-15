@@ -1,0 +1,113 @@
+body {
+  font-family: Merriweather, Georgia, serif;
+  line-height: 1.65;
+  background-color: #faf8f8;
+}
+
+h1, h2, h3, .navbar, .nav-footer, .quarto-listing input, .quarto-listing select {
+  font-family: "Fira Sans", "Trebuchet MS", system-ui, sans-serif;
+}
+
+h1, h2, h3 {
+  color: #36454f;
+  font-weight: 700;
+}
+
+h2 {
+  border-bottom-color: #b3cde0;
+}
+
+.navbar, .nav-footer {
+  --bs-navbar-color: #fff;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #fff;
+  --bs-navbar-brand-color: #fff;
+  --bs-navbar-brand-hover-color: #fff;
+  color: #fff;
+}
+
+.navbar .nav-link.active, .navbar .nav-link:hover, .nav-footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.nav-footer a {
+  color: inherit;
+}
+
+.profile-affiliation {
+  color: #536878;
+  font-family: "Fira Sans", "Trebuchet MS", system-ui, sans-serif;
+}
+
+#listing-recent-publications .listing-title {
+  font-size: 1rem;
+}
+
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.software-card {
+  min-width: 0;
+  padding: 1.125rem;
+  border: 1px solid #d5dee4;
+  border-radius: 0.75rem;
+  background-color: #fff;
+}
+
+.software-card h2 {
+  margin: 0 0 0.75rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.2rem;
+}
+
+.software-card p:last-child {
+  margin-bottom: 0;
+}
+
+.software-figure {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  aspect-ratio: 7 / 5;
+  margin-bottom: 0.875rem;
+  border: 1px solid #d5dee4;
+  border-radius: 0.375rem;
+  overflow: hidden;
+}
+
+.software-figure p {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.software-figure a {
+  display: block;
+  height: 100%;
+}
+
+.software-figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.software-placeholder {
+  border-style: dashed;
+  background-color: #edf2f5;
+  color: #536878;
+  font-family: "Fira Sans", "Trebuchet MS", system-ui, sans-serif;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 620px) {
+  .software-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
