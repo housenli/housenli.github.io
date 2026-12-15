@@ -1,5 +1,7 @@
 # Housen Li’s research homepage
 
+[Visit the live site](https://housenli.github.io/)
+
 This [Quarto](https://quarto.org/) site adapts [Rob J. Hyndman’s academic website starter](https://github.com/robjhyndman/quarto_website_template).
 
 From this directory, run `quarto preview` to edit and preview the site locally. Run `quarto render` to produce the static site in `_site/`.
