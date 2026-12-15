@@ -16,3 +16,7 @@ On this Mac, you can also run RStudio’s bundled Quarto from the project direct
 - Change navigation and other site-wide settings in `_quarto.yml`.
 
 For GitHub Pages, the deployable site is the rendered `_site/` directory. The previous hand-written `index.html` is available in Git history.
+
+## AI assistance
+
+OpenAI’s Codex assisted with the Quarto setup, page layouts, publication metadata, and editing the site text. Housen Li supplied the research statement and figures and directed the site’s editorial decisions.

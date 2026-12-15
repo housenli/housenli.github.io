@@ -1,0 +1,13 @@
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".quarto-listing .listing-author").forEach((authorList) => {
+    const parts = authorList.textContent.trim().split(/(,\s*)/);
+    authorList.replaceChildren(...parts.map((part) => {
+      if (part.trim() !== "Housen Li") return part;
+      const name = document.createElement("strong");
+      name.textContent = part;
+      return name;
+    }));
+  });
+});
+</script>
