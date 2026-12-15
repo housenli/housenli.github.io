@@ -19,4 +19,4 @@ For GitHub Pages, the deployable site is the rendered `_site/` directory. The pr
 
 ## AI assistance
 
-OpenAI’s Codex assisted with the Quarto setup, page layouts, publication metadata, and editing the site text. Housen Li supplied the research statement and figures and directed the site’s editorial decisions.
+OpenAI’s Codex assisted with the Quarto setup, page layouts, publication metadata, and editing the site text. 
