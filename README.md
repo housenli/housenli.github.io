@@ -15,7 +15,7 @@ On this Mac, you can also run RStudio’s bundled Quarto from the project direct
 - Add publications to `publications/records.yml`. Include the publication year, put the public paper URL in `path`, and list one or more Research headings in `categories`. The newest entries also appear on the homepage.
 - Change navigation and other site-wide settings in `_quarto.yml`.
 
-For GitHub Pages, the deployable site is the rendered `_site/` directory. The previous hand-written `index.html` is available in Git history.
+The GitHub Actions workflow renders and publishes the site to GitHub Pages on pushes to `main`. The previous hand-written `index.html` is available in Git history.
 
 ## AI assistance
 
