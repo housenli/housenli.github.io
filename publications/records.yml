@@ -4,30 +4,35 @@
   venue: arXiv preprint
   path: https://arxiv.org/abs/2612.22385
   categories: [Change-point analysis]
+  software: '[tacos](https://github.com/housenli/tacos)'
 - year: 2026
   title: Covariance scanning for adaptively optimal change point detection in high-dimensional linear models
   author: Haeran Cho, Housen Li
   venue: Bernoulli (forthcoming)
   path: https://arxiv.org/abs/2507.02552
   categories: [Change-point analysis]
+  software: '[tacos](https://github.com/housenli/tacos)'
 - year: 2026
   title: 'Online jump and kink detection in segmented linear regression: Statistical optimality meets computational efficiency'
   author: Annika Hüselitz, Housen Li, Axel Munk
   venue: Journal of Time Series Analysis
   path: https://doi.org/10.1111/jtsa.70035
   categories: [Change-point analysis]
+  software: '[FLOC](https://github.com/AnnikaHueselitz/FLOC)'
 - year: 2026
   title: 'Quick adaptive ternary segmentation: An efficient decoding procedure for hidden Markov models'
   author: Alexandre Mösching, Housen Li, Axel Munk
   venue: Journal of Computational and Graphical Statistics
   path: https://doi.org/10.1080/10618600.2025.2572328
   categories: [Change-point analysis]
+  software: '[QATS](https://github.com/AlexandreMoesching/QATS)'
 - year: 2026
   title: Inferring cooperativity from pooled measurements
   author: Robin Requadt, Housen Li
   venue: arXiv preprint
   path: https://arxiv.org/abs/2607.03088
   categories: [Nonparametric inference and inverse problems]
+  software: '[sdmc](https://gitlab.gwdg.de/requadt/sdmc)'
 - year: 2026
   title: Adaptive monotonicity testing in sublinear time
   author: Housen Li, Zhi Liu, Axel Munk
@@ -40,6 +45,7 @@
   venue: Journal of the Royal Statistical Society Series B 87 (5), 1528-1552
   path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AhMod-77fHWUC
   categories: [Change-point analysis]
+  software: '[inferchange](https://github.com/tobiaskley/inferchange)'
 - year: 2025
   title: Central limit theorems for the eigenvalues of graph Laplacians on data clouds
   author: Chenghui Li, Nicolás García Trillos, Housen Li, Leo Suchan
@@ -52,6 +58,7 @@
   venue: IEEE Transactions on NanoBioscience 24 (3), 305-317
   path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3ABqipwSGYUEgC
   categories: [Nonparametric inference and inverse problems, Applications in natural sciences and medicine]
+  software: '[idc](https://gitlab.gwdg.de/requadt/idc)'
 - year: 2025
   title: Weak convergence of Bayes estimators under general loss functions
   author: Robin Requadt, Housen Li, Axel Munk
@@ -64,6 +71,7 @@
   venue: Electronic Journal of Statistics
   path: https://doi.org/10.1214/25-EJS2476
   categories: [Statistical learning on graphs]
+  software: '[Xist](https://github.com/leosuchan/Xist)'
 - year: 2024
   title: 'Optimistic Search: Change Point Estimation for Large-scale Data via Adaptive Logarithmic Queries'
   author: Solt Kovács, Housen Li, Lorenz Haubner, Axel Munk, Peter Bühlmann
@@ -76,12 +84,14 @@
   venue: Communications Biology 7 (1), 1139
   path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3ANMxIlDl6LWMC
   categories: [Applications in natural sciences and medicine]
+  software: '[multi_match](https://github.com/gnies/multi_match)'
 - year: 2024
   title: Multiscale Quantile Regression with Local Error Control
   author: Zhi Liu, Housen Li
   venue: arXiv preprint
   path: https://arxiv.org/abs/2403.11356
   categories: [Change-point analysis]
+  software: '[muscle](https://github.com/liuzhi1993/muscle)'
 - year: 2024
   title: Adaptive minimax optimality in statistical inverse problems via SOLIT--Sharp Optimal Lepskii-Inspired Tuning
   author: Housen Li, Frank Werner
@@ -94,12 +104,14 @@
   venue: Biometrika 110 (1), 249--256
   path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3A-f6ydRqryjwC
   categories: [Change-point analysis]
+  software: '[ChangePoints](https://github.com/kovacssolt/ChangePoints)'
 - year: 2023
   title: A scalable clustering algorithm to approximate graph cuts
   author: Leo Suchan, Housen Li, Axel Munk
   venue: arXiv preprint
   path: https://arxiv.org/abs/2308.09613
   categories: [Statistical learning on graphs]
+  software: '[Xist](https://github.com/leosuchan/Xist)'
 - year: 2022
   title: Increased cytosolic calcium buffering contributes to a cellular arrhythmogenic substrate in iPSC-cardiomyocytes from patients with dilated cardiomyopathy
   author: Philipp Jung, Fitzwilliam Seibertz, Funsho Emmanuel Fakuade, Nadezda Ignatyeva, Shrivatsan Sampathkumar, Melanie Ritter, Housen Li, Fleur Elizabeth Mason, Antje Ebert, Niels Voigt
@@ -112,18 +124,21 @@
   venue: Annual Review of Statistics and Its Application
   path: https://doi.org/10.1146/annurev-statistics-040120-030531
   categories: [Nonparametric inference and inverse problems]
+  software: '[pyMIND](https://github.com/housenli/pyMIND) · [MIND](https://github.com/housenli/MIND)'
 - year: 2021
   title: Multiple haplotype reconstruction from allele frequency data
   author: Marta Pelizzola, Merle Behr, Housen Li, Axel Munk, Andreas Futschik
   venue: Nature Computational Science
   path: https://doi.org/10.1038/s43588-021-00056-5
   categories: [Applications in natural sciences and medicine]
+  software: '[haploSep](https://github.com/MartaPelizzola/haploSep)'
 - year: 2021
   title: Frame-constrained total variation regularization for white noise regression
   author: Miguel del Álamo, Housen Li, Axel Munk
   venue: The Annals of Statistics
   path: https://doi.org/10.1214/20-AOS2001
   categories: [Nonparametric inference and inverse problems]
+  software: '[pyMIND](https://github.com/housenli/pyMIND) · [MIND](https://github.com/housenli/MIND)'
 - year: 2020
   title: 'NETT: Solving Inverse Problems with Deep Neural Networks'
   author: Housen Li, Johannes Schwab, Stephan Antholzer, Markus Haltmeier
@@ -136,6 +151,7 @@
   venue: Biometrika 107 (2), 347--364
   path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3A4TOpqqG69KYC
   categories: [Change-point analysis, Nonparametric inference and inverse problems]
+  software: '[essHist](https://github.com/cran/essHist)'
 - year: 2020
   title: Empirical Risk Minimization as Parameter Choice Rule for General Linear Regularization Methods
   author: Housen Li, Frank Werner
@@ -154,12 +170,14 @@
   venue: Nanoscale Photonic Imaging, 283-312
   path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AhFOr9nPyWt4C
   categories: [Applications in natural sciences and medicine]
+  software: '[pyMIND](https://github.com/housenli/pyMIND) · [MIND](https://github.com/housenli/MIND)'
 - year: 2020
   title: 'Variational Multiscale Nonparametric Regression: Algorithms and Implementation'
   author: Miguel del Álamo, Housen Li, Axel Munk, Frank Werner
   venue: Algorithms
   path: https://doi.org/10.3390/a13110296
-  categories: []
+  categories: [Nonparametric inference and inverse problems]
+  software: '[pyMIND](https://github.com/housenli/pyMIND) · [MIND](https://github.com/housenli/MIND)'
 - year: 2019
   title: 'Multiscale Change-point Segmentation: Beyond Step Functions'
   author: Housen Li, Qinghai Guo, Axel Munk
@@ -178,6 +196,7 @@
   venue: Ann. Inst. H. Poincaré Probab. Statist. 54 (2), 1058-1097
   path: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bfH3tUcAAAAJ&citation_for_view=bfH3tUcAAAAJ%3AroLk4NBRz8UC
   categories: [Nonparametric inference and inverse problems]
+  software: '[pyMIND](https://github.com/housenli/pyMIND) · [MIND](https://github.com/housenli/MIND)'
 - year: 2018
   title: A linear time algorithm for multiscale quantile simulation
   author: C Huang, Housen Li, L Cheng, W Peng
@@ -190,12 +209,14 @@
   venue: Electronic Journal of Statistics
   path: https://doi.org/10.1214/16-EJS1131
   categories: [Change-point analysis]
+  software: '[FDRSeg](https://github.com/cran/FDRSeg)'
 - year: 2016
   title: Variational estimators in statistical multiscale analysis
   author: Housen Li
   venue: Doctoral dissertation, University of Göttingen
   path: https://doi.org/10.53846/goediss-5657
   categories: [Nonparametric inference and inverse problems]
+  software: '[pyMIND](https://github.com/housenli/pyMIND) · [MIND](https://github.com/housenli/MIND)'
 - year: 2015
   title: Justifying Tensor-Driven Diffusion from Structure-Adaptive Statistics of Natural Images
   author: Pascal Peter, Joachim Weickert, Axel Munk, Tatyana Krivobokova, Housen Li
