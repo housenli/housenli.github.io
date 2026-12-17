@@ -9,13 +9,14 @@ listing:
     type: table
     sort: "year desc"
     sort-ui: [year, title, author]
-    filter-ui: [year, title, author, venue]
+    filter-ui: [year, title, author, venue, software]
     page-size: 50
-    fields: [year, title, author, venue]
+    fields: [year, title, author, venue, software]
     field-display-names:
       year: Year
       author: Authors
       venue: Venue
+      software: Software
   - id: nonparametric-papers
     contents: records.yml
     include:
@@ -23,13 +24,14 @@ listing:
     type: table
     sort: "year desc"
     sort-ui: [year, title, author]
-    filter-ui: [year, title, author, venue]
+    filter-ui: [year, title, author, venue, software]
     page-size: 50
-    fields: [year, title, author, venue]
+    fields: [year, title, author, venue, software]
     field-display-names:
       year: Year
       author: Authors
       venue: Venue
+      software: Software
   - id: graph-papers
     contents: records.yml
     include:
@@ -37,13 +39,14 @@ listing:
     type: table
     sort: "year desc"
     sort-ui: [year, title, author]
-    filter-ui: [year, title, author, venue]
+    filter-ui: [year, title, author, venue, software]
     page-size: 50
-    fields: [year, title, author, venue]
+    fields: [year, title, author, venue, software]
     field-display-names:
       year: Year
       author: Authors
       venue: Venue
+      software: Software
   - id: applications-papers
     contents: records.yml
     include:
@@ -51,13 +54,14 @@ listing:
     type: table
     sort: "year desc"
     sort-ui: [year, title, author]
-    filter-ui: [year, title, author, venue]
+    filter-ui: [year, title, author, venue, software]
     page-size: 50
-    fields: [year, title, author, venue]
+    fields: [year, title, author, venue, software]
     field-display-names:
       year: Year
       author: Authors
       venue: Venue
+      software: Software
 ---
 
 See my [Google Scholar profile](https://scholar.google.com/citations?user=bfH3tUcAAAAJ&hl=en&oi=ao) for the complete list.
